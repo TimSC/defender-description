@@ -76,13 +76,6 @@ Both come from comparing raw positions instead of their difference.
 
 **CMOS settings.** Values quoted for operator settings come from the battery-backed CMOS of a MAME installation, the factory settings as stored there: difficulty 5, difficulty ceiling 15, humans restored every 5 waves, 3 ships and smart bombs, and a bonus every 10,000 points. A machine with different adjustments plays differently, and the documents say how.
 
-**Outside references.** Some references point outside this repository:
-- `rom-analysis/analysis.txt`, which holds the board memory map and ROM layout;
-- `defender_rom.c`;
-- the MAME notes in a README.
-
-These belong to the separate project in which the ROM was converted to C. The descriptions here stand on their own without them.
-
 **How sure the documents are.**
 - **Well grounded:** gameplay behaviour, timing and numbers. They were traced instruction by instruction, and the code that implements them was checked against the original in emulation.
 - **Less certain, and flagged where they occur:**
