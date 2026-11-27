@@ -83,3 +83,7 @@ Both come from comparing raw positions instead of their difference.
   - the fine detail of the explode and appear effects;
   - the meaning of a few cabinet timers.
 - **The tamper check** in misc.md was partly confirmed by running the game. Its effect on play was worked out from the code and not tested.
+
+## External references
+
+[Defender: The Last Word by Doug Mahugh](https://www.dougmahugh.com/defender-chapter01/) January 21, 2013
